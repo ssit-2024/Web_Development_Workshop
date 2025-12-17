@@ -1,0 +1,22 @@
+h1{
+    background-color: orange;
+    color: white;
+    text-align: center;
+    font-family:cursive;
+    font-size: 75px;
+    font-weight: bolder;
+    border:5px dotted black;
+    border-radius: 100%;
+    padding:50px;
+    margin-top: 10px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 30px;
+    background-image: url("flower.webp");
+}
+h1:hover{
+    color: orange;
+}
+h1:active{
+    color: pink;
+}
